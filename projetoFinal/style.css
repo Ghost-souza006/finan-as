@@ -1,0 +1,222 @@
+/* Container de Cadastro */
+.cadastro-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 20px;
+}
+
+.cadastro-card {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    max-width: 500px;
+    padding: 40px;
+    animation: slideUp 0.5s ease;
+}
+
+.cadastro-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo-icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #2e7d32, #43a047);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    box-shadow: 0 8px 20px rgba(46, 125, 50, 0.3);
+}
+
+.logo-icon i {
+    font-size: 36px;
+    color: white;
+}
+
+.cadastro-header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #212121;
+    margin-bottom: 8px;
+}
+
+.cadastro-header p {
+    color: #757575;
+    font-size: 14px;
+}
+
+/* ✅ GRUPO DE FORMULÁRIO COM ESPAÇAMENTO */
+.form-group {
+    margin-bottom: 24px; /* Espaçamento entre os campos */
+}
+
+.form-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+    font-weight: 500;
+    font-size: 14px;
+    color: #424242;
+}
+
+.form-label i {
+    color: #2e7d32;
+}
+
+.form-control {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    font-family: inherit;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #2e7d32;
+    box-shadow: 0 0 0 4px rgba(46, 125, 50, 0.1);
+}
+
+.form-control::placeholder {
+    color: #bdbdbd;
+}
+
+.password-input {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.password-input .form-control {
+    padding-right: 45px;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    background: none;
+    border: none;
+    color: #757575;
+    cursor: pointer;
+    padding: 5px;
+    transition: color 0.3s;
+}
+
+.toggle-password:hover {
+    color: #2e7d32;
+}
+
+.senha-forte {
+    margin-top: 8px;
+    font-size: 12px;
+    color: #757575;
+}
+
+.senha-forte .barra {
+    height: 4px;
+    background: #e0e0e0;
+    border-radius: 2px;
+    margin-top: 4px;
+    overflow: hidden;
+}
+
+.senha-forte .progresso {
+    height: 100%;
+    width: 0%;
+    transition: all 0.3s ease;
+}
+
+.progresso.fraca { 
+    width: 33%; 
+    background: #e53935; 
+}
+
+.progresso.media { 
+    width: 66%; 
+    background: #fb8c00; 
+}
+
+.progresso.forte { 
+    width: 100%; 
+    background: #43a047; 
+}
+
+.btn-cadastro {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.cadastro-footer {
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 25px;
+    border-top: 1px solid #eeeeee;
+    color: #757575;
+    font-size: 14px;
+}
+
+.cadastro-footer a {
+    color: #2e7d32;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.cadastro-footer a:hover {
+    text-decoration: underline;
+}
+
+.termos {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 20px;
+    font-size: 13px;
+    color: #757575;
+}
+
+.termos input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    margin-top: 2px;
+    accent-color: #2e7d32;
+}
+
+.termos a {
+    color: #2e7d32;
+    text-decoration: none;
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@media (max-width: 480px) {
+    .cadastro-card {
+        padding: 30px 20px;
+    }
+
+    .cadastro-header h1 {
+        font-size: 24px;
+    }
+    
+    .form-group {
+        margin-bottom: 20px; /* Menor espaçamento no mobile */
+    }
+}
